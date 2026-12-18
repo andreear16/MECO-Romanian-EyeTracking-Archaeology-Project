@@ -1,0 +1,3 @@
+Participant,Recording duration (s),Gaze samples,Gaze span (s),In-frame finite samples,In-frame non-blink samples,Device blink events,Mean blink duration (ms),Correct answers,Total questions
+Mara,72.241,13827,69.219359,13827,13033,20,193.67405000000002,4,4
+Rares,73.062,13983,69.990015,13983,13896,2,212.7525,4,4
